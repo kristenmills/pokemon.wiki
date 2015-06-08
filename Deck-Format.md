@@ -1,3 +1,4 @@
+This is the deck when it is stored as a users deck. Similar card format to an in game card, except an in game card has an owner and doesn't have a quantity.
 ```json
 [{
   "name":"Aromatisse (XY)",
