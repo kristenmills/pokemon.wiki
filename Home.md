@@ -1,3 +1,3 @@
 Welcome to the pokemon wiki!
 
-[Apiary](https://docs.catchemall.apiary.io)
+[Apiary](http://docs.catchemall.apiary.io)
