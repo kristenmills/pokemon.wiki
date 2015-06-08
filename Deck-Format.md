@@ -11,7 +11,7 @@
   "resistance":"Darkness -20",
   "retreatCost":"2",
   "rarity":"Rare Holo",
-  "text":"Ability: Fairy Transfer. As often as you like during your turn (before your attack), you may move a [Y] Energy attached to 1 of your Pokemon to another of your Pokemon. | [Y][Y][C] Fairy Wind: 60 damage."
+  "text":"Ability: Fairy Transfer. As often as you like during your turn (before your attack), you may move a [Y] Energy attached to 1 of your Pokemon to another of your Pokemon. | [Y][Y][C] Fairy Wind: 60 damage.",
   "quantity": 2
 },  
 {
