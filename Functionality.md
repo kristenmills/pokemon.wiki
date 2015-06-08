@@ -19,4 +19,7 @@ This is a list of the types of things we're going to need to be allowed to do. J
 * Reveal specific cards from hand
 * Reveal whole hand
 * Reveal prize cards
+* Attach energy to pokemon
+* Remove energy from a pokemon
+* Move energy from one pokemon to another
 * Dealing with sky field: Sky field allows for a maximum of 8 pokemon to be put on your bench. We can either A: Set the max bench size to 8 and just follow the rules normally, or,  since I believe it is the only card that effects the bench numbers, we can implement a special case for when the stadium is active.
