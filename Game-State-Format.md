@@ -17,7 +17,7 @@
 }
 ```
 
-There also might be additional results added later on
+There also might be additional results added later on. 
 
 ```json
 {
@@ -51,7 +51,10 @@ There also might be additional results added later on
     "username": "ethanjurman",
     "deck": "Name of deck",
     "discard": [{"card"}, {"card"}],
-    "stadium": null,
+    "draw": [{"card"}, {"card"}],
+    "hand": [{"card"}, {"card"}],
+    "prizes": [{"card"}, {"card"}],
+    "stadium": {"card"},
     "theLostZone": [{"card"}, {"card"}],
     "bench": [{ 
       "pokemon": {"card"},
@@ -76,3 +79,5 @@ There also might be additional results added later on
   }
 }
 ```
+
+**Note**: This is what is stored in the database. See the apiary docs that haven't been made yet to see what is actually returned. (It's mostly the same but it doesn't return fields you shouldn't be able to see)
