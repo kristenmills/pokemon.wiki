@@ -1,6 +1,7 @@
 This is a list of the types of things we're going to need to be allowed to do. Just don't want to forget anything.  If something is super bizarre add a reference to a card or list the move that needs it. 
 
-* Apply damage counters to the active pokemon.
+* Apply damage counters to any pokemon.
+* Remove damage counters from any pokemon
 * Flip a Coin
 * Draw prize cards
 * Put a pokemon on your bench
