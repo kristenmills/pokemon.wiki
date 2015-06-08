@@ -21,7 +21,7 @@ There also might be additional results added later on
 
 ```json
 {
-  "playerOne": {
+  "player": {
     "username": "kristenmills",
     "deck": "Name of deck",
     "discard": [{"card"}, {"card"}],
@@ -47,13 +47,10 @@ There also might be additional results added later on
       "status": null
     }
   },
-  "player2": {
+  "opponent": {
     "username": "ethanjurman",
     "deck": "Name of deck",
     "discard": [{"card"}, {"card"}],
-    "draw": [{"card"}, {"card"}],
-    "hand": [{"card"}, {"card"}],
-    "prizes": [{"card"}, {"card"}],
     "stadium": null,
     "theLostZone": [{"card"}, {"card"}],
     "bench": [{ 
