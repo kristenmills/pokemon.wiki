@@ -10,3 +10,7 @@ Get all games that you have participated in
 
 ### `/api/games/:key`
 Will get your information from the game
+
+## User
+
+I'm tired...tbd
