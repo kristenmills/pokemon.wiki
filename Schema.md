@@ -1,6 +1,7 @@
 ### Card
 ```javascript
  {
+  id: String,
   name: String,
   set: String,
   imageFile: String,
@@ -25,7 +26,17 @@
 ```
 
 ### Deck
-
+```javascript
+{
+  id: String,
+  name: String,
+  facebookId: String,
+  cards: [{
+    cardId: String,
+    quantity: Integer
+  }]
+}
+```
 
 ### Player
 The cardIds are stored in the proper locations. 
@@ -45,7 +56,7 @@ The cardIds are stored in the proper locations.
     evolvedFrom: [String],
     tool: String,
     energy: [String],
-    damage: Number,
+    damage: Integer,
     status: String 
   }],
   active: {
@@ -53,7 +64,7 @@ The cardIds are stored in the proper locations.
     evolvedFrom: [String],
     tool: String,
     energy: [String],
-    damage: Number,
+    damage: Integer,
     status: String
   }
 }
