@@ -38,10 +38,21 @@
 }
 ```
 
-### Player
-The cardIds are stored in the proper locations. 
+### Game
 ```javascript
 {
+  id: String,
+  results: {
+    winner: String
+  }
+}
+```
+
+### Player
+Most of those strings are `card ids` 
+```javascript
+{
+  id: String,
   facebookId: String,
   gameId: String,
   deckId: String,
