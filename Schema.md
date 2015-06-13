@@ -30,7 +30,7 @@
 {
   id: String,
   name: String,
-  facebookId: String,
+  userId: String,
   cards: [{
     cardId: String,
     quantity: Integer
@@ -53,7 +53,7 @@ Most of those strings are `card ids`
 ```javascript
 {
   id: String,
-  facebookId: String,
+  userId: String,
   gameId: String,
   deckId: String,
   discard: [String],
@@ -84,6 +84,7 @@ Most of those strings are `card ids`
 ### User
 ```javascript
 {
+  id: String,
   facebookId: String,
   email: String,
   name: String
